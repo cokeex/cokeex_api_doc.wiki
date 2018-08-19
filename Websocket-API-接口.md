@@ -85,7 +85,7 @@
 * params:
 1. `market`  (string)
 1. `limit`   (请求数量 int)
-1. `interval`(深度 String 如0.1 0.001 不合并深度则为“0”)
+1. `interval`(合并深度 string 如“0.001”表示合并为3位小数的深度 不合并深度则为“0”)
 
 #例：
 <pre><code>{ "method":"depth.query", "params":[ "BTCUSDT",20,"0"], "id": 7 }</code></pre>
