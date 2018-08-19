@@ -141,4 +141,72 @@
     ], 
     "id": null
 }</code></pre>
-  
+## 成交记录
+#请求
+
+* method:`deals.query`
+* params:
+1. `market`  (string)
+1. `limit`   (请求数量 int)
+1. `last_id` (上次返回结果的ID int)
+
+#例：
+<pre><code>{ "method":"deals.query", "params":[ "BTCUSDT",20,"0"], "id": 8 }</code></pre>
+
+#响应
+<pre><code>{
+    "error": null, 
+    "result": [
+        {
+            "id": 781, 
+            "time": 1534704616.475093, 
+            "price": "8050.55", 
+            "amount": "2.1", 
+            "type": "sell"
+        }, 
+        {
+            "id": 780, 
+            "time": 1534704616.468148, 
+            "price": "9008.87", 
+            "amount": "3", 
+            "type": "buy"
+        }, 
+        ...
+    ], 
+    "id": 8
+}</code></pre>
+#订阅：
+* method:`deals.subscribe`
+* params:
+1. `market`  (string)
+1. `market`  (string)
+...
+
+#例：
+<pre><code>{ "method":"deals.subscribe", "params":[ "BTCUSDT","ETHUSDT"], "id": 9 }</code></pre>
+
+#推送：
+<pre><code>{
+    "method": "deals.update", 
+    "params": [
+        "BTCUSDT", 
+        [
+            {
+                "id": 781, 
+                "time": 1534704616.475093, 
+                "price": "8050.55", 
+                "amount": "2.1", 
+                "type": "sell"
+            }, 
+            {
+                "id": 780, 
+                "time": 1534704616.468148, 
+                "price": "9008.87", 
+                "amount": "3", 
+                "type": "buy"
+            }, 
+           
+        ]
+    ], 
+    "id": null
+}</code></pre>
