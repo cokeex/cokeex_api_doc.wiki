@@ -4,6 +4,8 @@
 
 * method:`server.ping`
 
+#例
+<pre><code>{ "method":"server.ping", "params":[], "id": 0 }</code></pre>
 #响应
 <pre><code>{"error": null, "result": "pong", "id": 0}</code></pre>
 
@@ -12,6 +14,8 @@
 
 * method:`server.time`
 
+#例
+<pre><code>{ "method":"server.time", "params":[], "id": 0 }</code></pre>
 #响应
 <pre><code>{"error": null, "result": 1534701758, "id": 0}</code></pre>
 
