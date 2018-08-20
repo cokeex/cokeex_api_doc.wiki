@@ -4,7 +4,6 @@
 * [**API接口**](https://github.com/cokeex/cokeex_api_doc/wiki/Websocket-API-%E6%8E%A5%E5%8F%A3)
 
 ## REST API
-* 简介
-* 请求说明
+* [简介](https://github.com/cokeex/cokeex_api_doc/wiki/REST-API-%E7%AE%80%E4%BB%8B)
 * 签名说明
 * **API接口**
