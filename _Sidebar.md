@@ -5,5 +5,5 @@
 
 ## REST API
 * [简介](https://github.com/cokeex/cokeex_api_doc/wiki/REST-API-%E7%AE%80%E4%BB%8B)
-* 签名说明
+* [签名认证](https://github.com/cokeex/cokeex_api_doc/wiki/REST-API-%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81)
 * **API接口**
