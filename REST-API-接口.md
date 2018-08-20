@@ -141,3 +141,75 @@
     ],
     "error":null
 }</code></pre>
+## 账户
+**GET /api/v1/account/balance 获取用户余额**
+
+#请求标头
+
+* authorization:[签名数据](https://github.com/cokeex/cokeex_api_doc/wiki/REST-API-%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81)
+
+#请求参数:
+
+* `access_id`：access_id
+* `tonce`：unix时间戳。
+
+#例
+<pre><code>POST https://api.cokeex.com/api/v1/account/balance
+
+{“access_id":"60ba21958cb7a5319a802158e5546ae5","tonce":"1534746287"}
+</code></pre>
+#响应数据:
+<pre><code>{
+    "id":1534746773188,
+    "result":{
+        "BTC":{
+            "freeze":"97.08",         //冻结数量
+            "available":"199.35664"   //可用数量
+        }
+        "USDT":{
+            "freeze":"194026147.9302",
+            "available":"61556.6366678"
+        }
+        ...
+    },
+    "error":null
+}</code></pre>
+## 订单
+**POST /api/v1/order/place 下单**
+
+#请求标头
+
+* authorization:[签名数据](https://github.com/cokeex/cokeex_api_doc/wiki/REST-API-%E7%AD%BE%E5%90%8D%E8%AE%A4%E8%AF%81)
+
+#请求参数:
+
+* `access_id`：access_id
+* `tonce`：unix时间戳。
+* `market`：交易对
+* `amount`：下单数量
+* `price`：下单价格
+* `type`：buy或sell
+
+#例
+<pre><code>POST https://api.cokeex.com/api/v1/account/balance
+
+{“access_id":"60ba21958cb7a5319a802158e5546ae5","tonce":"1534746287","market":"BTCUSDT","amount":"0.02","price":"8538.55","type":"sell"}
+</code></pre>
+#响应数据:
+<pre><code>{
+    "id":1534747700103,    //时间
+    "result":{
+        "amount":"7.07",   //下单数量
+        "id":433103,       //订单ID
+        "deal_fee":"0",    //已消耗shoxuufei
+        "price":"8657.07", //下单金额
+        "market":"BTCUSDT",//交易对
+        "source":"api",    //下单方式
+        "deal_amount":"0", //成交额
+        "left":"7.07",     //未成交额
+        "type":"sell",     //下单类型
+        "ctime":1534747700.485553, //创建时间
+        "user":1           //下单用户
+    },
+    "error":null
+}</code></pre>
