@@ -108,3 +108,36 @@
     },
     "error":null
 }</code></pre>
+**GET /api/v1/market/deals 获取成交记录**
+
+#请求参数:
+
+* `market`：交易对
+* `last_id`：交易历史ID，发送0从最新记录中提取。
+
+#例
+
+[https://api.cokeex.com/api/v1/market/deals?market=BTCUSDT&last_id=0](https://api.cokeex.com/api/v1/market/deals?market=BTCUSDT&last_id=0)
+
+#响应数据:
+<pre><code>{
+    "id":1534745525569,
+    "result":[
+        {
+            "amount":"0.11",          //数量
+            "id":241490,              //订单id
+            "time":1534744067.565376, //时间
+            "price":"8651.42",        //价格
+            "type":"sell"             //方向
+        },
+        {
+            "amount":"0.22",
+            "id":241489,
+            "time":1534744067.356431,
+            "price":"8651.42",
+            "type":"buy"
+        }
+        ...
+    ],
+    "error":null
+}</code></pre>
