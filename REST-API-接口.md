@@ -66,7 +66,7 @@
         ...
     ],
     "error":null
-}</code><pre>
+}</code></pre>
 **GET /api/v1/market/depth 获取深度数据**
 
 #请求参数:
@@ -107,4 +107,4 @@
         ]
     },
     "error":null
-}</code><pre>
+}</code></pre>
