@@ -154,9 +154,7 @@
 * `tonce`：unix时间戳。
 
 #例
-<pre><code>POST https://api.cokeex.com/api/v1/account/balance
-
-{“access_id":"60ba21958cb7a5319a802158e5546ae5","tonce":"1534746287"}
+<pre><code>https://api.cokeex.com/api/v1/account/balance?access_id=60ba21958cb7a5319a802158e5546ae5&tonce=1534746287"
 </code></pre>
 #响应数据:
 <pre><code>{
@@ -191,9 +189,7 @@
 * `type`：buy或sell
 
 #例
-<pre><code>POST https://api.cokeex.com/api/v1/account/balance
-
-{“access_id":"60ba21958cb7a5319a802158e5546ae5","tonce":"1534746287","market":"BTCUSDT","amount":"0.02","price":"8538.55","type":"sell"}
+<pre><code>https://api.cokeex.com/api/v1/account/balance?access_id=60ba21958cb7a5319a802158e5546ae5&tonce=1534746287&market=BTCUSDT&amount=0.02&price=8538.55&type=sell
 </code></pre>
 #响应数据:
 <pre><code>{
