@@ -154,7 +154,7 @@
 * `tonce`：unix时间戳。
 
 #例
-<pre><code>https://api.cokeex.com/api/v1/account/balance?access_id=60ba21958cb7a5319a802158e5546ae5&tonce=1534746287"
+<pre><code>https://api.cokeex.com/api/v1/account/balance?access_id=60ba21958cb7a5319a802158e5546ae5&tonce=1534746287
 </code></pre>
 #响应数据:
 <pre><code>{
