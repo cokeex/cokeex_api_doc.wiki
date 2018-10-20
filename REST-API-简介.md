@@ -8,5 +8,5 @@
 
 ## 请求
 * 访问地址：https://api.cokeex.com
-* POST请求头信息中必须声明 Content-Type:application/json;
+* POST请求头信息中必须声明 Content-Type:x-www-form-urlencoded;
 * 使用 https 请求。
